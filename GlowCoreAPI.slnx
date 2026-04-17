@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="GlowCoreAPI.Application/GlowCoreAPI.Application.csproj" Id="ddd9b9e2-ea9b-43ed-ab2e-42b30e00537d" />
+  <Project Path="GlowCoreAPI.csproj" />
+  <Project Path="GlowCoreAPI.Domain/GlowCoreAPI.Domain.csproj" Id="53339f19-59d4-4fb0-b28d-31553df24283" />
+  <Project Path="GlowCoreAPI.Infrastructure/GlowCoreAPI.Infrastructure.csproj" Id="0c341850-542b-4107-83f9-303f747770b8" />
+  <Project Path="GlowCoreAPI.Shared/GlowCoreAPI.Shared.csproj" Id="ea447acc-02b1-4b7e-bf81-fb9b4196a2c8" />
+  <Project Path="GlowCoreJsonQuery/GlowCoreJsonQuery.csproj" Id="601296fe-4f86-4aec-9a47-1785dc15b735" />
+</Solution>
